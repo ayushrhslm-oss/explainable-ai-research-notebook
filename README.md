@@ -2,6 +2,8 @@
 
 Independent Aiu Lab experiment exploring how predictor dependence and model selection can affect feature explanation agreement. All data are fictional energy demand observations generated in code. This is a teaching and reproducibility demonstration, not a result from Ayu's ongoing PhD or a production model.
 
+[Explore the interactive research lab](https://aiu-lab-engineering-demos.ayu-aiulab.chatgpt.site/research-lab) to compare the results and explanation curves across conditions.
+
 ## Reproduce
 
 ```sh
